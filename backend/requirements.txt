@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-socketio
+aiofiles
+markdown
+python-multipart
+jinja2
+
